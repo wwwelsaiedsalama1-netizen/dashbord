@@ -7,6 +7,8 @@
 body{
     background-image: linear-gradient(to bottom ,#011727fc,transparent);
     display: flex;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
  .img-box{
     width: 60px;
